@@ -19,6 +19,7 @@ labels:
     - documentation
     - epic
     - feature
+    - performance
     - regression
     - test
     - upstream-mysql
@@ -30,6 +31,11 @@ labels:
     - critical-urgent
     - important-longterm
     - important-soon
+
+  triage:
+    - accepted
+    - backlog
+    - rejected
 
   # the /label allowlist, applied verbatim without a prefix
   labels:
