@@ -1,6 +1,6 @@
 {
     "name": "Prow",
-    "description": "Enable Prow-like automation for labeling and PR merge automation.",
+    "description": "Prow-like automation for labeling, reviews, PR merges and the CLA check and signing.",
     "categories": [
         "Automation"
     ]

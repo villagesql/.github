@@ -90,3 +90,13 @@ lgtm:
 # the sweep job evaluates the pull requests updated within this window; this is the default
 sweep:
   lookback: 1h
+
+# CLA checking and signing, on every repository whose Prow workflow lists /check-cla in
+# prow-commands. A contributor signs by commenting the sign phrase on their pull request;
+# villagesql-release-bot records the signature in the file below. Bots (dependabot[bot],
+# mintlify[bot], github-actions[bot]) pass without signing.
+# https://github.com/cncf/prow-github-actions/blob/main/docs/configuration.md#cla
+cla:
+  signatures: villagesql/villagesql-cla:cla/signatures.json@main
+  document: https://github.com/villagesql/villagesql-cla/blob/main/cla/CLA.md
+  domains: [percona.com]
