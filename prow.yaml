@@ -41,6 +41,7 @@ labels:
   labels:
     - documentation
     - question
+    - upstream
 
 # needs-* labels: see the require_matching_label section below
 require_matching_label:
@@ -100,3 +101,4 @@ cla:
   signatures: villagesql/villagesql-cla:cla/signatures.json@main
   document: https://github.com/villagesql/villagesql-cla/blob/main/cla/CLA.md
   domains: [percona.com]
+  exempt_label: upstream
